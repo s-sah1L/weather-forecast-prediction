@@ -1,0 +1,11 @@
+{
+  "tmax_mae": 1.336,
+  "tmax_mae_baseline": 1.544,
+  "tmax_rmse": 1.711,
+  "tmax_r2": 0.895,
+  "rain_accuracy": 0.836,
+  "rain_accuracy_baseline": 0.764,
+  "rain_roc_auc": 0.781,
+  "rain_f1": 0.375,
+  "rain_frequency_test": 0.192
+}
